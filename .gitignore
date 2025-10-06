@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+npm-debug.log
+*.log
+coverage
+dist
+build
+.env
+data.db
+test
